@@ -1,0 +1,1 @@
+Welcome to the Simple-Reddit wiki!
