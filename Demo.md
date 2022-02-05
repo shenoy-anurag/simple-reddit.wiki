@@ -15,4 +15,12 @@ The API Overview is covered [here](https://github.com/shenoy-anurag/simple-reddi
 If you want to try it out in your local, the setup instructions can be found [here](https://github.com/shenoy-anurag/simple-reddit/wiki/Setting-Up-Back-end).
 
 ## Sprint 1 Front-end Demo
-The demo video for the front-end can be found here: 
+The demo video for the front-end can be found here: [Frontend Demo](https://drive.google.com/file/d/1svFoIKg8okls_Xlgh6VWYPFFX9jlco2a/view?usp=sharing)
+We cover 6 functionalities in the video:
+- Navbar
+- Home page
+- Login
+- Signup
+- Posts
+- Subreddits
+- User Profile
