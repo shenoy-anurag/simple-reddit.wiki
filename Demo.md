@@ -28,4 +28,5 @@ We cover 6 functionalities in the video:
 
 
 # Spring 2
-## Sprint 2 Demo
+## Sprint 2 Frontend Testing using Cypress
+The test can be viewed [here](https://drive.google.com/file/d/16yHyO7vL0mWQ0T81pTiDotTDZmmMSJiQ/view?usp=sharing)
