@@ -47,6 +47,13 @@ We cover the following APIs in the video:
 - Login
 - Check-Username
 
+Other features:
+- Added testing and unit-testing (using testing, testify, and net/http packages)
+
+Bugs:
+- Signup allows duplicate users
+- Community creation allows duplicates
+
 Take a look at the [API Reference](https://github.com/shenoy-anurag/simple-reddit/wiki/API-Reference) to know more about the APIs.
 
 The API Overview is covered [here](https://github.com/shenoy-anurag/simple-reddit/wiki/API-Overview).
