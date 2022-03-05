@@ -26,8 +26,32 @@ We cover 6 functionalities in the video:
 - Subreddits
 - User Profile
 
-
 # Spring 2
+
+## Sprint 1 Back-end Demo
+The demo video for the back-end can be found here: [Backend Demo](https://drive.google.com/file/d/1eXH7SheuWwSaLg-Q1mmAUs7l9f5ipfCA/view?usp=sharing)
+
+We cover the following APIs in the video:
+- Create Community
+- Get Community Details
+- Edit Community Details
+- Delete Community Details
+- Create Post
+- Get Post
+- Get All Posts
+- Edit Post
+- Delete Post
+- Create Profile
+- Get Profile Details
+- Signup
+- Login
+- Check-Username
+
+Take a look at the [API Reference](https://github.com/shenoy-anurag/simple-reddit/wiki/API-Reference) to know more about the APIs.
+
+The API Overview is covered [here](https://github.com/shenoy-anurag/simple-reddit/wiki/API-Overview).
+We have added different common error types to API Overview.
+
 ## Sprint 2 Frontend Testing using Cypress
 The test can be viewed [here](https://drive.google.com/file/d/16yHyO7vL0mWQ0T81pTiDotTDZmmMSJiQ/view?usp=sharing)
 
