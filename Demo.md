@@ -49,10 +49,14 @@ We cover the following APIs in the video:
 
 Other features:
 - Added testing and unit-testing (using testing, testify, and net/http packages)
+- Testing: User module (Signup, Login), Posts (Create, Delete, Edit, Get)
 
 Bugs:
 - Signup allows duplicate users
 - Community creation allows duplicates
+
+#### Testing
+![Tests Screenshot](https://bnz05pap002files.storage.live.com/y4mbLsGPXWcP2U8IbWOt-xehGIVgu1sBRe62niKZcDoypc2Evle-m7ZQcT9ay4vOcKhRynf7qNNM5A0K_js2GKST85hn1zfK6aRpPGHZFodRanahPmR464B-r8bIu9CHZOGIcKLfbFnq5g7sv3gOZTa3_OgFMWsXkbYY7QNx5bvBJf_o5YRWMHeluJAMQb62CQv?width=2240&height=1382&cropmode=none)
 
 Take a look at the [API Reference](https://github.com/shenoy-anurag/simple-reddit/wiki/API-Reference) to know more about the APIs.
 
