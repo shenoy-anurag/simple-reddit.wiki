@@ -26,9 +26,9 @@ We cover 6 functionalities in the video:
 - Subreddits
 - User Profile
 
-# Spring 2
+# Sprint 2
 
-## Sprint 1 Back-end Demo
+## Sprint 2 Back-end Demo
 The demo video for the back-end can be found here: [Backend Demo](https://drive.google.com/file/d/1eXH7SheuWwSaLg-Q1mmAUs7l9f5ipfCA/view?usp=sharing)
 
 We cover the following APIs in the video:
