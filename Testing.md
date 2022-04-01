@@ -7,9 +7,12 @@
 
 #### Coverage 
 - Navigation Menu Routing
-- Proper New User SignUp
+- Proper User SignUp
 - Proper User Login
 - Proper User Logout
+- Logged Status Profile
+- Reddit Logo Home
+- Post (Create)
 
 #### Run
 1. Change the directory to base: `cd simple-reddit\`
