@@ -58,11 +58,6 @@ Bugs:
 #### Testing
 ![Tests Screenshot](https://bnz05pap002files.storage.live.com/y4mbLsGPXWcP2U8IbWOt-xehGIVgu1sBRe62niKZcDoypc2Evle-m7ZQcT9ay4vOcKhRynf7qNNM5A0K_js2GKST85hn1zfK6aRpPGHZFodRanahPmR464B-r8bIu9CHZOGIcKLfbFnq5g7sv3gOZTa3_OgFMWsXkbYY7QNx5bvBJf_o5YRWMHeluJAMQb62CQv?width=2240&height=1382&cropmode=none)
 
-Take a look at the [API Reference](https://github.com/shenoy-anurag/simple-reddit/wiki/API-Reference) to know more about the APIs.
-
-The API Overview is covered [here](https://github.com/shenoy-anurag/simple-reddit/wiki/API-Overview).
-We have added different common error types to API Overview.
-
 ## Sprint 2 Frontend Testing using Cypress
 The test can be viewed [here](https://drive.google.com/file/d/16yHyO7vL0mWQ0T81pTiDotTDZmmMSJiQ/view?usp=sharing)
 
@@ -83,3 +78,30 @@ This video covers:
 - Proper New User SignUp
 - Proper User Login
 - Proper User Logout
+
+# Sprint 3
+
+## Sprint 3 Back-end Demo
+The demo video for the back-end can be found here: 
+
+We cover the following APIs in the video:
+- Create Comment
+- Delete Comment
+- Vote Comment Up/Down
+
+Bugs:
+
+Testing:
+
+## Sprint 3 Frontend Demo
+The demo video for the frontend can be found here: 
+
+# Overall
+
+Take a look at the [API Reference](https://github.com/shenoy-anurag/simple-reddit/wiki/API-Reference) to know more about the APIs.
+
+The API Overview is covered [here](https://github.com/shenoy-anurag/simple-reddit/wiki/API-Overview).
+We have added different common error types to API Overview.
+
+If you want to try it out in your local, the setup instructions for backend can be found [here](https://github.com/shenoy-anurag/simple-reddit/wiki/Setting-Up-Back-end).
+Details on how to setup frontend can be found [here](https://github.com/shenoy-anurag/simple-reddit/wiki/Setup:-Front-end).
