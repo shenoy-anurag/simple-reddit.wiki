@@ -12,12 +12,12 @@
 - Proper User Logout
 
 #### Run
-1. Change the directory to frontend/forum-app : `cd frontend/forum-app`
+1. Change the directory to base: `cd simple-reddit\`
 2. Run `npx cypress open` in shell to open cypress.
 3. Locate the simple-reddit-frontend-testing.js in Test Runner.
 4. Run the test, visuals will display on the right. 
 
-Cypress allows developers to view each test frame by frame as well as snapshots of the test in process.
+Cypress allows developers to view each test frame by frame as well as snapshots of the test in the process.
 
 ### Backend
 #### Libraries
