@@ -1,5 +1,8 @@
 # Backend
-## Signup API
+
+## Users & Profiles
+
+### Signup API
 HTTP Method: `POST`
 
 URL: `/users/signup`
@@ -28,7 +31,7 @@ Response:
 }
 ```
 
-## Login API
+### Login API
 
 HTTP Method: `POST`
 
@@ -60,7 +63,7 @@ Response:
 }
 ```
 
-## Get Profile
+### Get Profile
 
 HTTP Method: `GET`
 
@@ -93,7 +96,8 @@ Response:
 }
 ```
 
-## Create Community (Create Subreddit)
+## Communities
+### Create Community (Create Subreddit)
 
 HTTP Method: `POST`
 
@@ -124,7 +128,7 @@ Response:
 }
 ```
 
-## Get Community (Get Subreddit details)
+### Get Community (Get Subreddit details)
 
 HTTP Method: `GET`
 
@@ -158,7 +162,44 @@ Response:
 }
 ```
 
-## Edit Community
+### Get All Communities
+HTTP Method: `GET`
+
+URL: `/community/all`
+
+Example URL: `/community/all?p=1&per_page=25`
+
+Params:
+```json
+{
+    "p": 1,
+    "per_page": 25
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 200,
+    "message": "success",
+    "data": {
+        "communities": [
+            {
+                "_id": "622034f897a3bc4ddc6333cd",
+                "name": "maths",
+                "description": "This community is a place to share and discuss new scientific research related to mathematics. Find and submit new publications and popular science coverage of current research.",
+                "subscriber_count": 0,
+                "created_at": "2022-03-03T03:24:40.546Z"
+            }
+        ],
+        "num_communities": 1
+    }
+}
+```
+
+### Edit Community
 
 HTTP Method: `PATCH`
 
@@ -191,7 +232,7 @@ Response:
 }
 ```
 
-## Delete Community
+### Delete Community
 
 HTTP Method: `DELETE`
 
@@ -221,7 +262,7 @@ Response:
 }
 ```
 
-## Create Post
+### Create Post
 
 HTTP Method: `POST`
 
@@ -252,7 +293,7 @@ Response:
 }
 ```
 
-## Get All Posts
+### Get All Posts
 
 HTTP Method: `GET`
 
@@ -306,7 +347,7 @@ Response:
 }
 ```
 
-## Edit Post
+### Edit Post
 
 HTTP Method: `PATCH`
 
@@ -340,7 +381,7 @@ Response:
 }
 ```
 
-## Delete Post
+### Delete Post
 
 HTTP Method: `DELETE`
 
@@ -365,6 +406,202 @@ Response:
         "deleted": {
             "DeletedCount": 1
         }
+    }
+}
+```
+
+## Comments
+
+### Create Comment
+
+HTTP Method: `POST`
+
+URL: `/comment`
+
+Body:
+```json
+{
+    "username": "albert",
+    "post_id": "62203092173468c1de0dc9e7",
+    "parent_id": null,
+    "body": "My first comment"
+}
+```
+
+HTTP Status Code: `201`
+
+Response:
+```json
+{
+    "status": 201,
+    "message": "success",
+    "data": {
+        "created": {
+            "InsertedID": "6247835d1397ba098f3591da"
+        }
+    }
+}
+```
+
+### Get Comment
+
+HTTP Method: `GET`
+
+URL: `/comment`
+
+Query Params:
+```json
+{
+    "post_id": "62203092173468c1de0dc9e7"
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 200,
+    "message": "success",
+    "data": {
+        "comments": [
+            {
+                "_id": "6247835d1397ba098f3591da",
+                "username": "albert",
+                "post_id": "62203092173468c1de0dc9e7",
+                "parent_id": "000000000000000000000000",
+                "body": "My first comment",
+                "upvotes": 0,
+                "downvotes": 0,
+                "total_votes": 0,
+                "is_root": true,
+                "is_votable": true,
+                "is_deleted": false,
+                "created_at": "2022-04-01T22:57:33.138Z",
+                "deleted_at": "0001-01-01T00:00:00Z"
+            },
+            {
+                "_id": "624783a71397ba098f3591db",
+                "username": "albert",
+                "post_id": "62203092173468c1de0dc9e7",
+                "parent_id": "6247835d1397ba098f3591da",
+                "body": "My second comment",
+                "upvotes": 0,
+                "downvotes": 0,
+                "total_votes": 0,
+                "is_root": false,
+                "is_votable": true,
+                "is_deleted": false,
+                "created_at": "2022-04-01T22:58:47.43Z",
+                "deleted_at": "0001-01-01T00:00:00Z"
+            }
+        ]
+    }
+}
+```
+
+### Vote Comment
+
+HTTP Method: `POST`
+
+URL: `/comment/vote`
+
+Body:
+```json
+{
+    "username": "albert",
+    "comment_id": "6247835d1397ba098f3591da",
+    "vote": "upvote" // either upvote or downvote
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 200,
+    "message": "success",
+    "data": {
+        "result": "voted"
+    }
+}
+```
+
+### Delete Comment
+
+HTTP Method: `DELETE`
+
+URL: `/comment`
+
+Query Params:
+```json
+{
+    "comment_id": "6247b8aa82d7be65e7a2b01d"
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 200,
+    "message": "success",
+    "data": {
+        "deleted": {
+            "MatchedCount": 1,
+            "ModifiedCount": 1,
+            "UpsertedCount": 0,
+            "UpsertedID": null
+        }
+    }
+}
+```
+
+## Feed & Home
+
+### Feed/Homepage Latest/Hot
+
+HTTP Method: `POST`
+
+URL: `/home`
+
+Request Body:
+```json
+{
+    "pagenumber": 1,
+    "numberofposts": 3,
+    "mode": "latest" // can be either "latest" or "hot"
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 200,
+    "message": "success",
+    "data": {
+        "posts": [
+            {
+                "_id": "624280fc3cf51b3e5a3b34f9",
+                "title": "delta post!!",
+                "body": "this really an delta post!!",
+                "upvotes": 1,
+                "downvotes": 0,
+                "created_at": "2022-03-29T03:46:04.747Z"
+            },
+            {
+                "_id": "62427a11934a5a17ec29fc67",
+                "title": "zeta post!!",
+                "body": "this really an zeta post!!",
+                "upvotes": 1,
+                "downvotes": 0,
+                "created_at": "2022-03-29T03:16:33.821Z"
+            }
+        ]
     }
 }
 ```
