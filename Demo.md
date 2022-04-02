@@ -82,7 +82,7 @@ This video covers:
 # Sprint 3
 
 ## Sprint 3 Back-end Demo
-The demo video for the back-end can be found here: 
+The demo video for the back-end can be found here:  [here](https://drive.google.com/file/d/1D8096wCBtAdYmNt3IhpkjkEYbiOqUnV0/view?usp=sharing)
 
 We cover the following APIs in the video:
 - Create Comment
@@ -94,7 +94,7 @@ Bugs:
 Testing:
 
 ## Sprint 3 Frontend Demo
-The demo video for the frontend can be found here: [here](https://drive.google.com/file/d/1D8096wCBtAdYmNt3IhpkjkEYbiOqUnV0/view?usp=sharing)
+The demo video for the frontend can be found here:
 
 # Overall
 
