@@ -107,7 +107,21 @@ We cover the following APIs in the video:
 - Get Post
 
 ## Sprint 3 Frontend Demo
-The demo video for the frontend can be found here:
+The demo video for the frontend can be found here: [here](https://drive.google.com/file/d/1rCyusi0c1ifSggTy2rOT8Nuno0RSXOPN/view?usp=sharing)
+
+We cover the following in the video:
+
+- View,Create,Delete Posts
+- Post connected with Database
+- View,Create,Delete Communities
+- Communities connected with Database
+- Posts are now connected with attached Communities
+- User logged in session management
+- User can view up-to-date communities
+- User can now create a new post with community
+- Snackbar notifications for every action
+- Delete User
+- Visual UI update, Colors
 
 # Overall
 
