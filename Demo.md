@@ -85,13 +85,26 @@ This video covers:
 The demo video for the back-end can be found here:  [here](https://drive.google.com/file/d/1D8096wCBtAdYmNt3IhpkjkEYbiOqUnV0/view?usp=sharing)
 
 We cover the following APIs in the video:
+##### Comments
 - Create Comment
-- Delete Comment
+- Get Comments for Post
 - Vote Comment Up/Down
+- Delete Comment
 
-Bugs:
+##### Communities
+- Get All Communities
 
-Testing:
+##### Feed
+- Feed/Homepage Latest
+- Feed/Homepage Hot
+
+#### Bugs:
+- Voting on Comments doesn't change score #202
+- Feed API allows 0 posts in a page, and negative pages allowed #156
+
+#### Go Tests:
+- Create Post
+- Get Post
 
 ## Sprint 3 Frontend Demo
 The demo video for the frontend can be found here:
