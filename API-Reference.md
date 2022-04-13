@@ -605,3 +605,219 @@ Response:
     }
 }
 ```
+
+## Saved Items
+
+### Update Saved Posts
+
+HTTP Method: `POST`
+
+URL: `localhost:8080/profile/savedposts`
+
+Request Body:
+```json
+{
+    "username": "beginner",
+    "post_id" : "622030a2173468c1de0dc9e9"
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 201,
+    "message": "success",
+    "data": {
+        "Updated": {
+            "MatchedCount": 1,
+            "ModifiedCount": 1,
+            "UpsertedCount": 0,
+            "UpsertedID": null
+        }
+    }
+}
+```
+
+### Update Saved Comments
+
+HTTP Method: `POST`
+
+URL: `localhost:8080/profile/savedcomments`
+
+Request Body:
+```json
+{
+    "username": "newstart",
+    "comment_id" : "6247c6d1e9fc8bd15527345e"
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 201,
+    "message": "success",
+    "data": {
+        "Updated": {
+            "MatchedCount": 1,
+            "ModifiedCount": 1,
+            "UpsertedCount": 0,
+            "UpsertedID": null
+        }
+    }
+}
+```
+
+### Get Saved Comments
+
+HTTP Method: `POST`
+
+URL: `localhost:8080/profile/getsavedcomments`
+
+Request Body:
+```json
+{
+    "username": "newstart",
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 201,
+    "message": "success",
+    "data": {
+        "saved_comments": [
+            {
+                "ID": "6247cb2ee9fc8bd155273463",
+                "UserName": "albert",
+                "PostId": "62203092173468c1de0dc9e7",
+                "ParentId": "6247cb16e9fc8bd155273462",
+                "Body": "My second comment",
+                "Upvotes": 0,
+                "Downvotes": 0,
+                "TotalVotes": 0,
+                "IsRoot": false,
+                "IsVotable": true,
+                "IsDeleted": false,
+                "CreatedAt": "2022-04-02T04:03:58.153Z",
+                "DeletedAt": "0001-01-01T00:00:00Z"
+            },
+            {
+                "ID": "6247c6d1e9fc8bd15527345e",
+                "UserName": "albert",
+                "PostId": "62203092173468c1de0dc9e7",
+                "ParentId": "000000000000000000000000",
+                "Body": "My first comment",
+                "Upvotes": 0,
+                "Downvotes": 0,
+                "TotalVotes": 0,
+                "IsRoot": true,
+                "IsVotable": true,
+                "IsDeleted": false,
+                "CreatedAt": "2022-04-02T03:45:21.445Z",
+                "DeletedAt": "0001-01-01T00:00:00Z"
+            }
+        ]
+    }
+}
+```
+
+### Get Saved Posts
+
+HTTP Method: `POST`
+
+URL: `localhost:8080/profile/getsavedposts`
+
+Request Body:
+```json
+{
+    "username": "newstart",
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 201,
+    "message": "success",
+    "data": {
+        "saved_posts": [
+            {
+                "ID": "62203092173468c1de0dc9e7",
+                "CommunityID": "622034f897a3bc4ddc6333cd",
+                "UserName": "deleted-user",
+                "Title": "beta post",
+                "Body": "this really a beta post!!",
+                "Upvotes": 1,
+                "Downvotes": 1,
+                "Ranking": 0,
+                "CreatedAt": "2022-03-03T03:06:05.89Z"
+            },
+            {
+                "ID": "6220309d173468c1de0dc9e8",
+                "CommunityID": "622034f897a3bc4ddc6333cd",
+                "UserName": "deleted-user",
+                "Title": "beta post",
+                "Body": "this really a beta post!!",
+                "Upvotes": 1,
+                "Downvotes": 1,
+                "Ranking": 0,
+                "CreatedAt": "2022-03-03T03:06:05.89Z"
+            },
+            {
+                "ID": "622030a2173468c1de0dc9e9",
+                "CommunityID": "622034f897a3bc4ddc6333cd",
+                "UserName": "deleted-user",
+                "Title": "beta post",
+                "Body": "this really a omega post!!",
+                "Upvotes": 1,
+                "Downvotes": 0,
+                "Ranking": 0,
+                "CreatedAt": "2022-03-03T03:06:10.402Z"
+            },
+            {
+                "ID": "622031364d66af313d24b424",
+                "CommunityID": "622034f897a3bc4ddc6333cd",
+                "UserName": "deleted-user",
+                "Title": "beta post",
+                "Body": "this really a beta post!!",
+                "Upvotes": 1,
+                "Downvotes": 1,
+                "Ranking": 0,
+                "CreatedAt": "2022-03-03T03:06:05.89Z"
+            },
+            {
+                "ID": "622031474d66af313d24b425",
+                "CommunityID": "622034f897a3bc4ddc6333cd",
+                "UserName": "deleted-user",
+                "Title": "beta post",
+                "Body": "this really a omega post!!",
+                "Upvotes": 1,
+                "Downvotes": 0,
+                "Ranking": 0,
+                "CreatedAt": "2022-03-03T03:06:10.402Z"
+            },
+            {
+                "ID": "622031474d66af313d24b465",
+                "CommunityID": "622034f897a3bc4ddc6333cd",
+                "UserName": "deleted-user",
+                "Title": "beta post",
+                "Body": "this really a omega post!!",
+                "Upvotes": 1,
+                "Downvotes": 0,
+                "Ranking": 0,
+                "CreatedAt": "2022-03-03T03:06:10.402Z"
+            }
+        ]
+    }
+}
+```
