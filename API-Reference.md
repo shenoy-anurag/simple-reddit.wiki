@@ -65,7 +65,7 @@ Response:
 
 ### Get Profile
 
-HTTP Method: `GET`
+HTTP Method: `POST`
 
 URL: `/profile`
 
@@ -262,28 +262,18 @@ Response:
 }
 ```
 
-
-
-
-
-
-
-
-
-
-
 ## Communities
 ### Create Community (Create Subreddit)
 
 HTTP Method: `POST`
 
-URL: `/community/`
+URL: `/community/create`
 
 Body:
 ```json
 {
     "username": "albert",
-    "name": "statistics",
+    "name": "soiology",
     "description": "This community is a place to share and discuss new scientific research related to mathematics. Find and submit new publications and popular science coverage of current research."
 }
 ```
@@ -296,25 +286,50 @@ Response:
     "status": 201,
     "message": "success",
     "data": {
-        "community_name": "statistics",
+        "community_name": "soiology",
         "created": {
-            "InsertedID": "6222f0d05e5d989234d589fd"
+            "InsertedID": "62567e37cf6eb9c361a175ea"
         }
     }
 }
 ```
 
-### Get Community (Get Subreddit details)
+### Check Community exists
 
-HTTP Method: `GET`
+HTTP Method: `POST`
 
-URL: `/community/:name`
-
-Example URL: `/community/maths`
+URL: `/community/check-name`
 
 Body:
 ```json
 {
+     "name": "Automobiles"
+}
+```
+
+HTTP Status Code: `201`
+
+Response:
+```json
+{
+    "status": 200,
+    "message": "success",
+    "data": {
+        "communityAlreadyExists": true
+    }
+}
+```
+
+### Get Community Details
+
+HTTP Method: `POST`
+
+URL: `/community`
+
+Body:
+```json
+{
+    "name":"Automobiles",
     "isuser":false
 }
 ```
@@ -328,12 +343,75 @@ Response:
     "message": "success",
     "data": {
         "community": {
-            "_id": "622034f897a3bc4ddc6333cd",
-            "name": "maths",
-            "description": "This community is a place to share and discuss new scientific research related to mathematics. Find and submit new publications and popular science coverage of current research.",
+            "_id": "6252415034f27cddf5eed238",
+            "name": "Automobiles",
+            "description": "Cars",
             "subscriber_count": 0,
-            "created_at": "2022-03-03T03:24:40.546Z"
+            "created_at": "2022-04-10T02:30:40.756Z"
         }
+    }
+}
+```
+
+### Get Communities created by a user
+
+HTTP Method: `POST`
+
+URL: `/community`
+
+Body:
+```json
+{
+    "name":"albert",
+    "isuser":true
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 200,
+    "message": "success",
+    "data": {
+        "communitites": [
+            {
+                "_id": "622034f897a3bc4ddc6333cd",
+                "name": "maths",
+                "description": "This community is a place to share and discuss new scientific research related to mathematics. Find and submit new publications and popular science coverage of current research.",
+                "subscriber_count": 0,
+                "created_at": "2022-03-03T03:24:40.546Z"
+            },
+            {
+                "_id": "6222920c8d23ca452a704b5d",
+                "name": "philosphy",
+                "description": "This community is a place to share and discuss new scientific research related to mathematics. Find and submit new publications and popular science coverage of current research.",
+                "subscriber_count": 0,
+                "created_at": "2022-03-04T22:26:20.909Z"
+            },
+            {
+                "_id": "6222f0d05e5d989234d589fd",
+                "name": "statistics",
+                "description": "This community is a place to share and discuss new scientific research related to mathematics. Find and submit new publications and popular science coverage of current research.",
+                "subscriber_count": 0,
+                "created_at": "2022-03-05T05:10:40.005Z"
+            },
+            {
+                "_id": "624730de212504780a388aad",
+                "name": "tech",
+                "description": "test community        ",
+                "subscriber_count": 0,
+                "created_at": "2022-04-01T17:05:34.348Z"
+            },
+            {
+                "_id": "62567e37cf6eb9c361a175ea",
+                "name": "soiology",
+                "description": "This community is a place to share and discuss new scientific research related to mathematics. Find and submit new publications and popular science coverage of current research.",
+                "subscriber_count": 0,
+                "created_at": "2022-04-13T07:39:35.46Z"
+            }
+        ]
     }
 }
 ```
@@ -434,6 +512,97 @@ Response:
         "deleted": {
             "DeletedCount": 1
         }
+    }
+}
+```
+
+### Get subscribers for a Community
+
+HTTP Method: `POST`
+
+URL: `/community/subscribers`
+
+Body:
+```json
+{
+    "name": "science"
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 200,
+    "message": "success",
+    "data": {
+        "community_subscribers": [
+            {
+                "ID": "6221aede166f9af20221409d",
+                "firstname": "Johnny",
+                "lastname": "Dough",
+                "email": "john.doe@ufl.edu",
+                "username": "jonnyboy123",
+                "password": "$2a$10$ihEoWpkC1qAz2440xZegqeWBN3zrA8etvKrrnc8QL4/IkwqnPfHHW",
+                "subcriptions": [
+                    "6247cdb1139e263ba363a3aa",
+                    "6247cdb1139e263ba363a3aa",
+                    "6247cdb1139e263ba363a3aa",
+                    "6247cdb1139e263ba363a3aa",
+                    "6247cdb1139e263ba363a3aa"
+                ],
+                "Joined": "2022-03-04T06:17:02.673Z"
+            },
+            {
+                "ID": "6221aede166f9af20221409d",
+                "firstname": "Johnny",
+                "lastname": "Dough",
+                "email": "john.doe@ufl.edu",
+                "username": "jonnyboy123",
+                "password": "$2a$10$ihEoWpkC1qAz2440xZegqeWBN3zrA8etvKrrnc8QL4/IkwqnPfHHW",
+                "subcriptions": [
+                    "6247cdb1139e263ba363a3aa",
+                    "6247cdb1139e263ba363a3aa",
+                    "6247cdb1139e263ba363a3aa",
+                    "6247cdb1139e263ba363a3aa",
+                    "6247cdb1139e263ba363a3aa"
+                ],
+                "Joined": "2022-03-04T06:17:02.673Z"
+            },
+            {
+                "ID": "6221aede166f9af20221409d",
+                "firstname": "Johnny",
+                "lastname": "Dough",
+                "email": "john.doe@ufl.edu",
+                "username": "jonnyboy123",
+                "password": "$2a$10$ihEoWpkC1qAz2440xZegqeWBN3zrA8etvKrrnc8QL4/IkwqnPfHHW",
+                "subcriptions": [
+                    "6247cdb1139e263ba363a3aa",
+                    "6247cdb1139e263ba363a3aa",
+                    "6247cdb1139e263ba363a3aa",
+                    "6247cdb1139e263ba363a3aa",
+                    "6247cdb1139e263ba363a3aa"
+                ],
+                "Joined": "2022-03-04T06:17:02.673Z"
+            },
+            {
+                "ID": "6221aede166f9af20221409d",
+                "firstname": "Johnny",
+                "lastname": "Dough",
+                "email": "john.doe@ufl.edu",
+                "username": "jonnyboy123",
+                "password": "$2a$10$ihEoWpkC1qAz2440xZegqeWBN3zrA8etvKrrnc8QL4/IkwqnPfHHW",
+                "subcriptions": [
+                    "6247cdb1139e263ba363a3aa",
+                    "6247cdb1139e2t3bffr3a367",
+                    "6247cdb1139e2d3ba363adr3",
+                    "6247cdb1139e2q3bas63a3qa",
+                    "6247cdb1139e263ta363a3ra"
+                ],
+                "Joined": "2022-03-04T06:17:02.673Z"
+            }
+        ]
     }
 }
 ```
@@ -676,6 +845,53 @@ Response:
 }
 ```
 
+## Feed & Home
+
+### Feed/Homepage Latest/Hot
+
+HTTP Method: `POST`
+
+URL: `/home`
+
+Request Body:
+```json
+{
+    "pagenumber": 1,
+    "numberofposts": 3,
+    "mode": "latest" // can be either "latest" or "hot"
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 200,
+    "message": "success",
+    "data": {
+        "posts": [
+            {
+                "_id": "624280fc3cf51b3e5a3b34f9",
+                "title": "delta post!!",
+                "body": "this really an delta post!!",
+                "upvotes": 1,
+                "downvotes": 0,
+                "created_at": "2022-03-29T03:46:04.747Z"
+            },
+            {
+                "_id": "62427a11934a5a17ec29fc67",
+                "title": "zeta post!!",
+                "body": "this really an zeta post!!",
+                "upvotes": 1,
+                "downvotes": 0,
+                "created_at": "2022-03-29T03:16:33.821Z"
+            }
+        ]
+    }
+}
+```
+
 ### Vote Comment
 
 HTTP Method: `POST`
@@ -731,53 +947,6 @@ Response:
             "UpsertedCount": 0,
             "UpsertedID": null
         }
-    }
-}
-```
-
-## Feed & Home
-
-### Feed/Homepage Latest/Hot
-
-HTTP Method: `POST`
-
-URL: `/home`
-
-Request Body:
-```json
-{
-    "pagenumber": 1,
-    "numberofposts": 3,
-    "mode": "latest" // can be either "latest" or "hot"
-}
-```
-
-HTTP Status Code: `200`
-
-Response:
-```json
-{
-    "status": 200,
-    "message": "success",
-    "data": {
-        "posts": [
-            {
-                "_id": "624280fc3cf51b3e5a3b34f9",
-                "title": "delta post!!",
-                "body": "this really an delta post!!",
-                "upvotes": 1,
-                "downvotes": 0,
-                "created_at": "2022-03-29T03:46:04.747Z"
-            },
-            {
-                "_id": "62427a11934a5a17ec29fc67",
-                "title": "zeta post!!",
-                "body": "this really an zeta post!!",
-                "upvotes": 1,
-                "downvotes": 0,
-                "created_at": "2022-03-29T03:16:33.821Z"
-            }
-        ]
     }
 }
 ```
