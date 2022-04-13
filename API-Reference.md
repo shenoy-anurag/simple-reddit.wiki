@@ -173,7 +173,7 @@ Response:
 
 HTTP Method: `POST`
 
-URL: `localhost:8080/profile/getsavedposts`
+URL: `/profile/getsavedposts`
 
 Request Body:
 ```json
@@ -788,7 +788,7 @@ Response:
 
 HTTP Method: `POST`
 
-URL: `localhost:8080/profile/savedposts`
+URL: `/profile/savedposts`
 
 Request Body:
 ```json
@@ -820,7 +820,7 @@ Response:
 
 HTTP Method: `POST`
 
-URL: `localhost:8080/profile/savedcomments`
+URL: `/profile/savedcomments`
 
 Request Body:
 ```json
@@ -852,7 +852,7 @@ Response:
 
 HTTP Method: `POST`
 
-URL: `localhost:8080/profile/getsavedcomments`
+URL: `/profile/getsavedcomments`
 
 Request Body:
 ```json
@@ -909,7 +909,7 @@ Response:
 
 HTTP Method: `POST`
 
-URL: `localhost:8080/profile/getsavedposts`
+URL: `/profile/getsavedposts`
 
 Request Body:
 ```json
