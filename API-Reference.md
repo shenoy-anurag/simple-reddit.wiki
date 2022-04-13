@@ -95,6 +95,182 @@ Response:
     }
 }
 ```
+### Edit Profile
+
+HTTP Method: `PATCH`
+
+URL: `/profile/`
+
+Body:
+```json
+{
+    "firstname": "John",
+    "lastname": "Dough",
+    "email": "johnny.boy@ufl.edu",
+    "username": "jonnyboy123"
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 201,
+    "message": "success",
+    "data": {
+        "Updated": {
+            "MatchedCount": 1,
+            "ModifiedCount": 1,
+            "UpsertedCount": 0,
+            "UpsertedID": null
+        }
+    }
+}
+```
+
+### Delete Profile
+
+HTTP Method: `POST`
+
+URL: `/profile/delete`
+
+Body:
+```json
+{
+    "username": "killed",
+    "password": "password123"
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 200,
+    "message": "success",
+    "data": {
+        "deletedProfile": {
+            "DeletedCount": 1
+        },
+        "deletedSaved": {
+            "DeletedCount": 1
+        },
+        "deletedUser": {
+            "DeletedCount": 1
+        },
+        "updated_posts": {
+            "MatchedCount": 0,
+            "ModifiedCount": 0,
+            "UpsertedCount": 0,
+            "UpsertedID": null
+        },
+        "username": "killed"
+    }
+}
+```
+
+HTTP Method: `POST`
+
+URL: `localhost:8080/profile/getsavedposts`
+
+Request Body:
+```json
+{
+    "username": "newstart",
+}
+```
+
+HTTP Status Code: `200`
+
+Response:
+```json
+{
+    "status": 201,
+    "message": "success",
+    "data": {
+        "saved_posts": [
+            {
+                "ID": "62203092173468c1de0dc9e7",
+                "CommunityID": "622034f897a3bc4ddc6333cd",
+                "UserName": "deleted-user",
+                "Title": "beta post",
+                "Body": "this really a beta post!!",
+                "Upvotes": 1,
+                "Downvotes": 1,
+                "Ranking": 0,
+                "CreatedAt": "2022-03-03T03:06:05.89Z"
+            },
+            {
+                "ID": "6220309d173468c1de0dc9e8",
+                "CommunityID": "622034f897a3bc4ddc6333cd",
+                "UserName": "deleted-user",
+                "Title": "beta post",
+                "Body": "this really a beta post!!",
+                "Upvotes": 1,
+                "Downvotes": 1,
+                "Ranking": 0,
+                "CreatedAt": "2022-03-03T03:06:05.89Z"
+            },
+            {
+                "ID": "622030a2173468c1de0dc9e9",
+                "CommunityID": "622034f897a3bc4ddc6333cd",
+                "UserName": "deleted-user",
+                "Title": "beta post",
+                "Body": "this really a omega post!!",
+                "Upvotes": 1,
+                "Downvotes": 0,
+                "Ranking": 0,
+                "CreatedAt": "2022-03-03T03:06:10.402Z"
+            },
+            {
+                "ID": "622031364d66af313d24b424",
+                "CommunityID": "622034f897a3bc4ddc6333cd",
+                "UserName": "deleted-user",
+                "Title": "beta post",
+                "Body": "this really a beta post!!",
+                "Upvotes": 1,
+                "Downvotes": 1,
+                "Ranking": 0,
+                "CreatedAt": "2022-03-03T03:06:05.89Z"
+            },
+            {
+                "ID": "622031474d66af313d24b425",
+                "CommunityID": "622034f897a3bc4ddc6333cd",
+                "UserName": "deleted-user",
+                "Title": "beta post",
+                "Body": "this really a omega post!!",
+                "Upvotes": 1,
+                "Downvotes": 0,
+                "Ranking": 0,
+                "CreatedAt": "2022-03-03T03:06:10.402Z"
+            },
+            {
+                "ID": "622031474d66af313d24b465",
+                "CommunityID": "622034f897a3bc4ddc6333cd",
+                "UserName": "deleted-user",
+                "Title": "beta post",
+                "Body": "this really a omega post!!",
+                "Upvotes": 1,
+                "Downvotes": 0,
+                "Ranking": 0,
+                "CreatedAt": "2022-03-03T03:06:10.402Z"
+            }
+        ]
+    }
+}
+```
+
+
+
+
+
+
+
+
+
+
 
 ## Communities
 ### Create Community (Create Subreddit)
