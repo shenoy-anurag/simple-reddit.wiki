@@ -607,6 +607,7 @@ Response:
 }
 ```
 
+## Posts
 ### Create Post
 
 HTTP Method: `POST`
