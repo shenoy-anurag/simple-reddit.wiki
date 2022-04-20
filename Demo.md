@@ -100,7 +100,7 @@ We cover the following APIs in the video:
 
 #### Bugs:
 - Voting on Comments doesn't change score #202
-- Feed API allows 0 posts in a page, and negative pages allowed #156
+- Feed API allows 0 posts on a page, and negative pages are allowed #156
 
 #### Go Tests:
 - Create Post
@@ -111,14 +111,14 @@ The demo video for the frontend can be found here: [here](https://drive.google.c
 
 We cover the following in the video:
 
-- View,Create,Delete Posts
+- View, Create, Delete Posts
 - Post connected with Database
-- View,Create,Delete Communities
+- View, Create, Delete Communities
 - Communities connected with Database
 - Posts are now connected with attached Communities
 - User logged in session management
-- User can view up-to-date communities
-- User can now create a new post with community
+- Users can view up-to-date communities
+- User can now create a new post with the community
 - Snackbar notifications for every action
 - Delete User
 - Visual UI update, Colors
@@ -137,9 +137,11 @@ We cover the following APIs in the video:
 
 ##### Communities
 - Get subscribers
+- Update subscribers
 
 ##### Users
-- Get Subscribers
+- Get Subscriptions
+- Update Subscriptions
 
 #### Bugs:
 - request body validation error for getting communities #292
@@ -158,5 +160,5 @@ Take a look at the [API Reference](https://github.com/shenoy-anurag/simple-reddi
 The API Overview is covered [here](https://github.com/shenoy-anurag/simple-reddit/wiki/API-Overview).
 We have added different common error types to API Overview.
 
-If you want to try it out in your local, the setup instructions for backend can be found [here](https://github.com/shenoy-anurag/simple-reddit/wiki/Setting-Up-Back-end).
-Details on how to setup frontend can be found [here](https://github.com/shenoy-anurag/simple-reddit/wiki/Setup:-Front-end).
+If you want to try it out in your local, the setup instructions for the backend can be found [here](https://github.com/shenoy-anurag/simple-reddit/wiki/Setting-Up-Back-end).
+Details on how to set up the front can be found [here](https://github.com/shenoy-anurag/simple-reddit/wiki/Setup:-Front-end).
