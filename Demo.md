@@ -123,6 +123,34 @@ We cover the following in the video:
 - Delete User
 - Visual UI update, Colors
 
+# Sprint 4
+
+## Sprint 4 Back-end Demo
+The demo video for the back-end can be found here:  [here]()
+
+We cover the following APIs in the video:
+##### Saved Items
+- Save a comment
+- Save a post
+- Get saved posts
+- Get saved comments
+
+##### Communities
+- Get subscribers
+
+##### Users
+- Get Subscribers
+
+#### Bugs:
+- request body validation error for getting communities #292
+- Update Subscription isn't reflecting the updated community subscribers #288
+
+#### Go Tests:
+- Saved Posts
+- Saved Comments
+- Community Subscribers
+- Profile Subscriptions
+
 # Overall
 
 Take a look at the [API Reference](https://github.com/shenoy-anurag/simple-reddit/wiki/API-Reference) to know more about the APIs.
