@@ -146,6 +146,8 @@ We cover the following APIs in the video:
 #### Bugs:
 - request body validation error for getting communities #292
 - Update Subscription isn't reflecting the updated community subscribers #288
+- security risk, the saved Posts APIs are returning DBModels #340
+- Saved Comments API are returning DB Models, security risk #341
 
 #### Go Tests:
 - Saved Posts
