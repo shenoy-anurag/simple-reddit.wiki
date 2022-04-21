@@ -179,6 +179,10 @@ User Stories for Frontend
 ### Testing
 - Updated Cypress testing for new system changes
 
+https://user-images.githubusercontent.com/34638485/164417641-874e2a2b-11a7-4438-a956-ce75595941c6.mp4
+
+
+
 # Overall
 
 Take a look at the [API Reference](https://github.com/shenoy-anurag/simple-reddit/wiki/API-Reference) to know more about the APIs.
