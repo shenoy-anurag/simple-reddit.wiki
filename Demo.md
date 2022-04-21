@@ -126,7 +126,7 @@ We cover the following in the video:
 # Sprint 4
 
 ## Sprint 4 Back-end Demo
-The demo video for the back-end can be found here:  [here]()
+https://user-images.githubusercontent.com/19914954/164345268-cbf9c181-1c5f-47f8-8940-ffdb18aefb9d.mp4
 
 We cover the following APIs in the video:
 ##### Saved Items
@@ -148,12 +148,36 @@ We cover the following APIs in the video:
 - Update Subscription isn't reflecting the updated community subscribers #288
 - security risk, the saved Posts APIs are returning DBModels #340
 - Saved Comments API are returning DB Models, security risk #341
+- No limit on number of votes on a Post by a single User #346
+- Only user who created post could vote on it #352
 
 #### Go Tests:
 - Saved Posts
 - Saved Comments
 - Community Subscribers
 - Profile Subscriptions
+
+## Sprint 4 Frontend Demo
+
+### Tasks
+User Stories for Frontend
+- View Posts
+- Edit Posts
+- Rate Posts
+- Save Posts
+- Add Comments
+- Delete Comments
+- Users can subscribe to a community
+- Users can now only create a post or community only while logged in
+- Dynamic pages for each post and each community
+- Support
+- Terms and Conditions
+- Privacy Policy
+- Content Policy
+- Mod Policy
+
+### Testing
+- Updated Cypress testing for new system changes
 
 # Overall
 
